@@ -160,4 +160,4 @@ adb install app/build/outputs/apk/release/app-arm64-v8a-release.apk
 
 ## License
 
-Add your preferred license here (e.g., MIT License).
+This project is licensed under the [MIT License](LICENSE).
