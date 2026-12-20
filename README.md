@@ -110,7 +110,7 @@ To create a signed **release** build:
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/USERNAME/REPO.git
+git clone https://github.com/mahe62/mQR-mobile
 cd mQR
 ```
 
