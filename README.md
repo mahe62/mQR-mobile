@@ -1,4 +1,4 @@
-# mQR
+# mQR - Mobile QR Code Scanner
 
 A **100% offline** Android **QR Code & Barcode scanner and generator** — no ads, no tracking, and no internet permission.
 
