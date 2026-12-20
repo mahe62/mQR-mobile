@@ -283,24 +283,7 @@ private val knownPaymentPackages = listOf(
     KnownPaymentApp("ovo.id", "OVO", false),
     KnownPaymentApp("ovo.id.wallet", "OVO", false),
     KnownPaymentApp("com.telkom.mwallet", "LinkAja", false),
-    KnownPaymentApp("id.flip", "Flip", false),
-    // Bank (Jago paling atas)
-    KnownPaymentApp("com.jago.digitalBanking", "Jago", true),
-    KnownPaymentApp("id.co.bankbkemobile.digitalbank", "SeaBank", true),
-    KnownPaymentApp("com.bca", "BCA mobile", true),
-    KnownPaymentApp("com.bca.mybca", "myBCA", true),
-    KnownPaymentApp("com.bca.mybca.omni.android", "myBCA", true),
-    KnownPaymentApp("com.bcadigital.blu", "blu", true),
-    KnownPaymentApp("com.bca.blu", "blu", true),
-    KnownPaymentApp("id.bmri.livin", "Livin' by Mandiri", true),
-    KnownPaymentApp("id.co.bankmandiri.livin", "Livin' by Mandiri", true),
-    KnownPaymentApp("id.co.bri.brimo", "BRImo", true),
-    KnownPaymentApp("com.bri.mobilebrimo", "BRImo", true),
-    KnownPaymentApp("id.bni.wondr", "wondr by BNI", true),
-    KnownPaymentApp("src.com.bni", "BNI Mobile", true),
-    KnownPaymentApp("co.id.bankbsi.superapp", "BYOND by BSI", true),
-    KnownPaymentApp("id.co.cimbniaga.mobile.android", "OCTO Mobile", true),
-    KnownPaymentApp("com.btpn.dc", "Jenius", true)
+    KnownPaymentApp("id.flip", "Flip", false)
 )
 
 fun installedPaymentApps(ctx: Context): List<PaymentApp> {
