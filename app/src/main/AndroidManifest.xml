@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="28" />
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.SEND" />
+            <data android:mimeType="image/*" />
+        </intent>
+        <package android:name="com.gojek.gopay" />
+        <package android:name="com.gojek.app" />
+        <package android:name="id.dana" />
+        <package android:name="com.shopeepay.id" />
+        <package android:name="com.shopee.id" />
+        <package android:name="com.jago.digitalBanking" />
+        <package android:name="ovo.id" />
+        <package android:name="ovo.id.wallet" />
+        <package android:name="com.telkom.mwallet" />
+        <package android:name="id.co.bankbkemobile.digitalbank" />
+        <package android:name="com.bca" />
+        <package android:name="com.bca.mybca" />
+        <package android:name="com.bca.mybca.omni.android" />
+        <package android:name="com.bcadigital.blu" />
+        <package android:name="com.bca.blu" />
+        <package android:name="id.bmri.livin" />
+        <package android:name="id.co.bankmandiri.livin" />
+        <package android:name="id.co.bri.brimo" />
+        <package android:name="com.bri.mobilebrimo" />
+        <package android:name="id.bni.wondr" />
+        <package android:name="src.com.bni" />
+        <package android:name="co.id.bankbsi.superapp" />
+        <package android:name="id.co.cimbniaga.mobile.android" />
+        <package android:name="id.flip" />
+        <package android:name="com.btpn.dc" />
+    </queries>
+    <application android:label="@string/app_name" android:icon="@mipmap/ic_launcher" android:roundIcon="@mipmap/ic_launcher_round"
+        android:allowBackup="false" android:theme="@style/Theme.Pindai" android:supportsRtl="true">
+        <activity android:name=".MainActivity" android:exported="true" android:launchMode="singleTop"
+            android:configChanges="orientation|screenSize|keyboardHidden|locale|layoutDirection">
+            <intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter>
+            <intent-filter><action android:name="android.intent.action.SEND" /><category android:name="android.intent.category.DEFAULT" /><data android:mimeType="image/*" /></intent-filter>
+        </activity>
+        <service android:name=".ScanTileService" android:exported="true" android:icon="@drawable/ic_tile" android:label="@string/tile_label"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter><action android:name="android.service.quicksettings.action.QS_TILE" /></intent-filter>
+        </service>
+        <provider android:name="androidx.core.content.FileProvider" android:authorities="${applicationId}.files" android:exported="false" android:grantUriPermissions="true">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/paths" />
+        </provider>
+    </application>
+</manifest>
